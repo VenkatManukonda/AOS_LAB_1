@@ -1,0 +1,3 @@
+Operating systems manage resources.
+Threads enable concurrency.
+Operating systems use threads to improve performance.
